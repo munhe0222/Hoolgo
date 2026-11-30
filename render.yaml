@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: hoolgo-munhe0222
+    runtime: static
+    branch: main
+    buildCommand: echo "Publishing Hoolgo static site"
+    staticPublishPath: .
+    autoDeployTrigger: commit
